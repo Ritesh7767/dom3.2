@@ -4,29 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        li:nth-child(even) {
+            font-style: italic;
+            color: red
+        }
+        li:nth-child(odd) {
+            color: blue;
+            font-weight: bold
+        }
+    </style>
 </head>
 <body>
-    <div class="container">
-        <h1></h1>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, culpa, deserunt hic odio illum architecto quaerat quia possimus sapiente quod ducimus? Minus doloribus accusamus debitis! Commodi voluptatem repudiandae voluptates ipsa omnis! Ad officia cupiditate, suscipit commodi quaerat, reiciendis hic, ea consequuntur ullam maxime quas fuga eaque cumque eveniet aliquid dolore excepturi. Voluptatibus alias possimus sed ipsa. A repellendus eligendi quae rem obcaecati eos libero, et porro aliquid. Iusto consequuntur cupiditate numquam rerum, eveniet nisi optio quisquam ea delectus earum dolorum quibusdam, modi vel fugit? Voluptates illo obcaecati hic odit, cupiditate dolores non dolore voluptatum harum, tenetur quos voluptate deleniti laboriosam.</p>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, culpa, deserunt hic odio illum architecto quaerat quia possimus sapiente quod ducimus? Minus doloribus accusamus debitis! Commodi voluptatem repudiandae voluptates ipsa omnis! Ad officia cupiditate, suscipit commodi quaerat, reiciendis hic, ea consequuntur ullam maxime quas fuga eaque cumque eveniet aliquid dolore excepturi. Voluptatibus alias possimus sed ipsa. A repellendus eligendi quae rem obcaecati eos libero, et porro aliquid. Iusto consequuntur cupiditate numquam rerum, eveniet nisi optio quisquam ea delectus earum dolorum quibusdam, modi vel fugit? Voluptates illo obcaecati hic odit, cupiditate dolores non dolore voluptatum harum, tenetur quos voluptate deleniti laboriosam.</p>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, culpa, deserunt hic odio illum architecto quaerat quia possimus sapiente quod ducimus? Minus doloribus accusamus debitis! Commodi voluptatem repudiandae voluptates ipsa omnis! Ad officia cupiditate, suscipit commodi quaerat, reiciendis hic, ea consequuntur ullam maxime quas fuga eaque cumque eveniet aliquid dolore excepturi. Voluptatibus alias possimus sed ipsa. A repellendus eligendi quae rem obcaecati eos libero, et porro aliquid. Iusto consequuntur cupiditate numquam rerum, eveniet nisi optio quisquam ea delectus earum dolorum quibusdam, modi vel fugit? Voluptates illo obcaecati hic odit, cupiditate dolores non dolore voluptatum harum, tenetur quos voluptate deleniti laboriosam.</p>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, culpa, deserunt hic odio illum architecto quaerat quia possimus sapiente quod ducimus? Minus doloribus accusamus debitis! Commodi voluptatem repudiandae voluptates ipsa omnis! Ad officia cupiditate, suscipit commodi quaerat, reiciendis hic, ea consequuntur ullam maxime quas fuga eaque cumque eveniet aliquid dolore excepturi. Voluptatibus alias possimus sed ipsa. A repellendus eligendi quae rem obcaecati eos libero, et porro aliquid. Iusto consequuntur cupiditate numquam rerum, eveniet nisi optio quisquam ea delectus earum dolorum quibusdam, modi vel fugit? Voluptates illo obcaecati hic odit, cupiditate dolores non dolore voluptatum harum, tenetur quos voluptate deleniti laboriosam.</p>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, culpa, deserunt hic odio illum architecto quaerat quia possimus sapiente quod ducimus? Minus doloribus accusamus debitis! Commodi voluptatem repudiandae voluptates ipsa omnis! Ad officia cupiditate, suscipit commodi quaerat, reiciendis hic, ea consequuntur ullam maxime quas fuga eaque cumque eveniet aliquid dolore excepturi. Voluptatibus alias possimus sed ipsa. A repellendus eligendi quae rem obcaecati eos libero, et porro aliquid. Iusto consequuntur cupiditate numquam rerum, eveniet nisi optio quisquam ea delectus earum dolorum quibusdam, modi vel fugit? Voluptates illo obcaecati hic odit, cupiditate dolores non dolore voluptatum harum, tenetur quos voluptate deleniti laboriosam.</p>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel, culpa, deserunt hic odio illum architecto quaerat quia possimus sapiente quod ducimus? Minus doloribus accusamus debitis! Commodi voluptatem repudiandae voluptates ipsa omnis! Ad officia cupiditate, suscipit commodi quaerat, reiciendis hic, ea consequuntur ullam maxime quas fuga eaque cumque eveniet aliquid dolore excepturi. Voluptatibus alias possimus sed ipsa. A repellendus eligendi quae rem obcaecati eos libero, et porro aliquid. Iusto consequuntur cupiditate numquam rerum, eveniet nisi optio quisquam ea delectus earum dolorum quibusdam, modi vel fugit? Voluptates illo obcaecati hic odit, cupiditate dolores non dolore voluptatum harum, tenetur quos voluptate deleniti laboriosam.</p>
-    </div>
+    
+    <button>Add Item</button>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
     <script>
+        const ul = document.querySelector("ul")
 
-        document.querySelector(".container").style.backgroundColor = "yellow"
-
-        document.querySelector("h1").textContent = "Welcome to the DOM World!"
-
-        const p = document.getElementsByTagName("p")
-        
-        for(let i = 0; i < p.length; i++){
-            p[i].style.color = "blue"
-        }
-
+        document.querySelector("button").addEventListener("click", () => {
+            const li = document.createElement("li")
+            li.textContent = "New Item"
+            ul.append(li)
+        })
     </script>
 </body>
 </html>
